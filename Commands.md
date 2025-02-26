@@ -190,6 +190,10 @@ GMs: Diamondo25
 ```
 /utf8test -- Show popup for testing UTF-8 characters
 ```
+## /lookup
+```
+/lookup <item|equip|map|mob|quest|npc> <search string> -- Look up IDs for an object from a search string.
+```
 # level 2
 ## /create, /item
 ```
