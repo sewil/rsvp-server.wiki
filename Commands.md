@@ -497,6 +497,10 @@ TODO
 ```
 /loadhusk <charid> -- Load the character in as a husk
 ```
+## /ipban
+```
+/ipban <ip> -- IP ban a user.
+```
 # Client commands
 ## Admin
 ### /track
